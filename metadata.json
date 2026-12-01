@@ -1,0 +1,6 @@
+{
+  "name": "Island Royale",
+  "description": "Colourful cartoon mobile battle arena shooter with room-code multiplayer, enemy waves, and level 1-10 progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
